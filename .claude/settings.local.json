@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/alex/.claude/**)",
+      "Read(//Users/alex/.claude/plugins/**)",
+      "Bash(npm -v)",
+      "Bash(pnpm -v)",
+      "Bash(npx --yes create-next-app@latest web --typescript --tailwind --app --src-dir --no-eslint --use-npm --turbopack --import-alias \"@/*\" --yes)",
+      "Bash(npm run *)",
+      "Bash(echo \"started, pid=$!\")",
+      "Read(//tmp/**)",
+      "Bash(npm install *)",
+      "Bash(rm -f /tmp/clawd-dev.log; ps aux | grep -E \"next dev|npm\" | grep -v grep | head)",
+      "Bash(kill 71286 72193)",
+      "Bash(kill -9 71286 72193)",
+      "Bash(curl -s -o /tmp/clawd-page.html -w \"status=%{http_code}\\\\n\" http://localhost:3000/)"
+    ]
+  }
+}

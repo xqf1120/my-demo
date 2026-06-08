@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f4f1ec;
+  --panel: #ffffff;
+  --ink: #2b2620;
+  --ink-soft: #6b6359;
+  --line: #e7e2da;
+  --accent: #cd6e58;
+  --accent-soft: #f5d9d1;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
